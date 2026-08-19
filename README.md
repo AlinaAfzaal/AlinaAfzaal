@@ -1,24 +1,42 @@
-<h1 align="center">Hi 👋, I'm Alina Afzaal</h1>
-<h3 align="center">A passionate and experienced web developer and Now focusing on Mobile App development using Flutter Framework</h3>
+<div align="center">
 
+# 👋 Hi, I'm Alina Afzaal
 
+### 💻 Full Stack Web Developer
 
-- 🌱 I’m currently learning **Flutter**
+Building scalable, responsive & user-focused digital experiences.
 
-- 👯 I’m looking to collaborate on **Flutter and PHP projects**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alina-afzaal-061163209/)
+[![GitHub](https://img.shields.io/badge/GitHub-AlinaAfzaal-181717?style=for-the-badge&logo=github)](https://github.com/AlinaAfzaal)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alinaafzaalhussain@gmail.com)
 
-- 💬 Ask me about **Web Development**
+</div>
 
-- 📫 How to reach me **alinaafzaalhussain@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/alina-afzaal-061163209" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="alina-afzaal-061163209" height="30" width="40" /></a>
-<a href="https://instagram.com/alinaafzaalhussain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="alinaafzaalhussain" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/alinaafzaalhuss1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="alinaafzaalhuss1" height="30" width="40" /></a>
-</p>
+## 🚀 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
+I'm a **Full Stack Web Developer with 2+ years of professional experience**
+building end-to-end web solutions.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=alinaafzaal&show_icons=true&locale=en&layout=compact" alt="alinaafzaal" /></p>
+I enjoy transforming ideas and business requirements into:
+
+- ⚡ Responsive web applications
+- 🧩 Scalable software architectures
+- 🔌 Robust APIs
+- 🗄️ Reliable database systems
+- 📱 Mobile applications
+- 🔐 Secure and maintainable software
+
+I believe in **clean code, continuous learning and solving real-world
+problems through technology.**
+
+---
+
+## 💡 What I Love Building
+
+```text
+Frontend       → Responsive & Interactive Interfaces
+Backend        → Scalable APIs & Business Logic
+Databases      → Reliable Data Architecture
+Architecture   → Clean & Maintainable Systems
