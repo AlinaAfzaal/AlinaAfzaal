@@ -16,7 +16,7 @@ Building scalable, responsive & user-focused digital experiences.
 
 ## 🚀 About Me
 
-I'm a **Full Stack Web Developer with 2+ years of professional experience**
+I'm a **Full Stack Web Developer with 3+ years of professional experience**
 building end-to-end web solutions.
 
 I enjoy transforming ideas and business requirements into:
