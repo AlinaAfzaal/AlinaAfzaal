@@ -31,6 +31,8 @@ I enjoy transforming ideas and business requirements into:
 I believe in **clean code, continuous learning and solving real-world
 problems through technology.**
 
+**Visit my portfolio https://alinaafzaal.github.io/portfolio/**
+
 ---
 
 ## 💡 What I Love Building
